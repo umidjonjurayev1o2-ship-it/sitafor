@@ -1,0 +1,57 @@
+*{
+   margin: 0px;
+   padding: 0px;
+   box-sizing: border-box;
+}
+h1{
+    text-align: center;
+    width: fit-content;
+    background-color: rgb(49, 15, 197);
+    color: white;
+    text-align: justify;
+    margin:0 auto;
+    padding: 24px 30px;
+    font-family: Inter;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 64px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+    border-radius: 20px;
+    margin-top: 20px;
+
+}
+.asdf{
+
+width: 500px;
+height: 750px;
+background-color: black;
+padding: 50px;
+margin: 20px auto;
+border-radius: 20px;
+}
+body{
+background-color: rgb(97, 230, 115);
+}
+.qizil{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background-color: red;
+    margin: 0 auto;
+}
+.sariq{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background-color: rgb(193, 212, 23);
+    margin: 0 auto;
+}
+.yashil{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background-color: rgb(60, 255, 0);
+    margin: 0 auto;
+}
